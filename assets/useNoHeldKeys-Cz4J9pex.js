@@ -1,0 +1,1 @@
+import{W as e}from"./pwa-ClE-2ErB.js";var t=e();function n(){t.useEffect(()=>{let e=e=>{if(!e.repeat)return;let t=e.target;(e.key===`Enter`&&!t.closest(`textarea`)||e.key===` `&&!t.closest(`input, textarea`))&&e.preventDefault()};return window.addEventListener(`keydown`,e,!0),()=>window.removeEventListener(`keydown`,e,!0)},[])}export{n as t};

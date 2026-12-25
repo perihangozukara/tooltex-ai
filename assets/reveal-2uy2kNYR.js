@@ -1,0 +1,1 @@
+function e(e){e&&(e.focus(),requestAnimationFrame(()=>{let t=e.closest(`.field`)??e;(t.offsetHeight<220?t:t.querySelector(`.field-error`)??e).scrollIntoView({block:`center`})}))}export{e as t};

@@ -1,0 +1,1 @@
+function e(e){return e.replace(/[İIı]/g,`i`).toLowerCase().normalize(`NFD`).replace(/[\u0300-\u036f]/g,``).trim()}var t={p:`b`,t:`d`,k:`g`};function n(e,n){if(e.includes(n))return!0;let r=t[n.slice(-1)];return n.length>3&&r!==void 0&&e.includes(n.slice(0,-1)+r)}export{n,e as t};

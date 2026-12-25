@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://perihangozukara.github.io/tooltex-ai/sitemap.xml
